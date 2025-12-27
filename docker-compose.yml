@@ -1,6 +1,6 @@
 services:
   app:
     build: .
-    command: pnpm run start:prod
+    command: pnpm run start
     volumes:
       - .:/app
